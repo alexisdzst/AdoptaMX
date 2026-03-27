@@ -1,0 +1,17 @@
+[project]
+name = "adoptamx"
+version = "1.0.0"
+description = "Plataforma de adopción de mascotas"
+requires-python = ">=3.9"
+dependencies = [
+    "flet",
+    "mysql-connector-python",
+]
+
+[tool.flet]
+org = "com.tuuniversidad"
+product = "AdoptaMX"
+company = "Tu Universidad"
+
+[tool.flet.app]
+path = "."
